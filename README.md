@@ -181,19 +181,6 @@ I am especially interested in reducing the amount of framework machinery between
 
 I am comfortable moving between low-level and product-level work. A typical project can take me from debugging a rendering or process issue to designing an API, writing a CLI, packaging a release, or building the interface around it.
 
----
-
-## 🧱 How I tend to build
-
-```text
-> understand the system first
-> keep dependencies deliberate
-> make behaviour observable
-> prefer boring reliability
-> automate releases early
-> keep source → running software understandable
-> use AI as a tool, not a substitute for understanding
-```
 
 ---
 
