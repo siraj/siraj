@@ -1,14 +1,14 @@
-# 👾 Siraj Razick - GNU/FOSS Developer CTO cloudgpu.io
+# 👾 Siraj Razick | GNU/FOSS Developer | Founder, cloudgpu.io
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│ CTO :: SYSTEMS ENGINEER :: LOW-LEVEL GRAPHICS :: AI :: INFRA │
+│ SYSTEMS ENGINEER :: COMPILERS :: GRAPHICS :: OPEN SOURCE     │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-Systems engineer and CTO of cloudgpu.io, working across low level graphics, developer tooling, distributed systems, fintech infrastructure, and AI agents.
+Systems engineer and founder of cloudgpu.io. My work includes compilers, native runtimes, browser engines, desktop systems and distributed software.
 
-I specialise in web layout engines - Mozilla, Google Chrome and WebKit - my initial work started hacking KHTML
+I have worked on Mozilla, Chromium and WebKit. My early browser work began with KHTML.
 
 I have been building software since the KDE 3/4 era, mostly in C and C++, with later work spanning Python, TypeScript, Go, Linux infrastructure, GPU workloads, and modern agent systems.
 
@@ -17,6 +17,24 @@ I have been building software since the KDE 3/4 era, mostly in C and C++, with l
 ---
 
 ## 🎮 What I work on
+
+### 🤖 Compilers and native runtimes
+
+My current work is [Hola-CC](https://github.com/cloudgpu/hola-cc), a programming language and compiler for AI applications, and Hola, a native C agent runtime.
+
+```text
+[ SOURCE ] → [ COMPILER ] → [ NATIVE RUNTIME ] → [ MODEL / TOOLS ]
+```
+
+The work includes:
+
+* Compiler frontend and execution backends
+* Native C runtime and tool execution
+* Model Context Protocol (MCP)
+* Local and remote inference
+* CPU and GPU execution
+
+The aim is to make software that can run on hardware controlled by its users without requiring a particular model provider.
 
 ### 🖥️ Systems and graphics
 
@@ -28,16 +46,16 @@ My strongest background is in systems software: desktop shells, display-server w
 
 Areas I have worked deeply in include:
 
-- C and C++ systems programming
-- Wayland and compositor architecture
-- keyboard/input stacks
-- text rendering and font shaping
-- terminal emulation and PTY integration
-- GPU-aware applications and runtime constraints
-- Linux packaging and reproducible builds
-- Qt, GStreamer, X11/Xwayland, browser-engine codebases
+* C and C++ systems programming
+* Wayland and compositor architecture
+* keyboard/input stacks
+* text rendering and font shaping
+* terminal emulation and PTY integration
+* GPU-aware applications and runtime constraints
+* Linux packaging and reproducible builds
+* Qt, GStreamer, X11/Xwayland, browser-engine codebases
 
-Today, much of that work continues around **PlexyDesk**, where I focus on display-server and desktop-system engineering.
+This work includes [PlexyDesk](https://plexydesk.com), which I started in 2007.
 
 ### 🌐 Browser engines and platform code
 
@@ -55,35 +73,14 @@ I worked in areas around browser APIs, rendering and compositing behaviour, UI/i
 
 The lasting skills from that period are still directly relevant to the work I do now:
 
-- navigating and modifying very large C++ codebases
-- understanding rendering and event pipelines end to end
-- debugging behaviour that crosses framework, OS, and graphics boundaries
-- maintaining compatibility across platforms and API layers
-- working with mature review processes and upstream maintainers
-- reasoning about performance-sensitive, user-visible systems
+* navigating and modifying very large C++ codebases
+* understanding rendering and event pipelines end to end
+* debugging behaviour that crosses framework, OS, and graphics boundaries
+* maintaining compatibility across platforms and API layers
+* working with mature review processes and upstream maintainers
+* reasoning about performance-sensitive, user-visible systems
 
 Browser-engine work was also an important bridge between my KDE years and the later display-server work. It reinforced my interest in the layers underneath applications: rendering, input, graphics, process boundaries, and platform plumbing.
-
-### 🤖 AI agents and developer tooling
-
-More recently I have been building agent runtimes and developer tools, with an emphasis on keeping the underlying systems small, understandable, and portable.
-
-```text
-[ AGENT LOOP ] → [ TOOLS ] → [ MODEL ] → [ SYSTEM ]
-```
-
-The work spans:
-
-- agent loops and tool execution
-- model-provider integration
-- retrieval and context management
-- local and remote inference
-- native plugins and extensibility
-- coding and system-administration workflows
-- CLI, shell, and editor integration
-- GPU-backed inference infrastructure
-
-A lot of this work sits under the **cloudgpu.io** umbrella.
 
 ### 💾 Fintech and production infrastructure
 
@@ -91,14 +88,14 @@ I spent several years working on regulated financial infrastructure and Bitcoin-
 
 It gave me long-term experience with:
 
-- payment and settlement systems
-- authentication and identity flows
-- cryptographic service integration
-- event-driven and message-based systems
-- GraphQL and service APIs
-- database migrations and operational tooling
-- Docker-based deployment environments
-- software that has to survive security review
+* payment and settlement systems
+* authentication and identity flows
+* cryptographic service integration
+* event-driven and message-based systems
+* GraphQL and service APIs
+* database migrations and operational tooling
+* Docker-based deployment environments
+* software that has to survive security review
 
 I keep the internal architecture and implementation details of that work private, but the engineering discipline from it still shapes how I build systems today.
 
@@ -112,7 +109,7 @@ I started contributing to open source during the KDE 3 and KDE 4 transition.
 
 My early work included KDE desktop components, Plasma-related code, SVG-based UI experiments, desktop launchers, build fixes, and supporting libraries.
 
-Projects from that period include **KBFX**, **Raptor / Plasmic-Raptor**, and upstream work across KDE repositories.
+Projects from that period include **KBFX**, [Raptor / Plasmic-Raptor](https://github.com/siraj/raptor), [PlexyDesk](https://github.com/siraj/plexydesk), and upstream work across KDE repositories.
 
 That period taught me most of the habits I still value: reading unfamiliar code, working inside large projects, taking review seriously, and fixing the layer underneath the visible bug.
 
@@ -122,28 +119,32 @@ I also contributed upstream work around **WebKit, Chromium / Google Chrome, and 
 
 Rather than listing individual bugs or patches here, I prefer to describe the engineering experience it gave me: working inside mature browser stacks, understanding rendering and input paths, dealing with cross-platform behaviour, and getting changes through established upstream review processes.
 
-For me, that period was where desktop systems work expanded into browser systems work—and where I became comfortable operating inside codebases large enough that no single person can hold the whole architecture in their head.
+For me, that period was where desktop systems work expanded into browser systems work; and where I became comfortable operating inside codebases large enough that no single person can hold the whole architecture in their head.
 
 ### 🔧 Other systems work
 
 Over the years I have also worked on projects involving:
 
-- GStreamer and QNX
-- XMPP libraries and services
-- parser and grammar experiments
-- macOS I/O Kit
-- Bitcoin infrastructure
-- Linux desktop tooling
-- GPU utilities
-- native hardware-control software
+* GStreamer and QNX
+* XMPP libraries and services
+* parser and grammar experiments
+* macOS I/O Kit
+* Bitcoin infrastructure
+* Linux desktop tooling
+* GPU utilities
+* native hardware-control software
 
 ---
 
 ## 🧩 Selected public work
 
+### 🤖 Hola and Hola-CC
+
+[Hola-CC](https://github.com/cloudgpu/hola-cc) is my current compiler project. Hola is the associated native C agent runtime. My focus is native execution, model portability and local computing.
+
 ### 🖥️ PlexyDesk
 
-[PlexyDesk](https://github.com/plexydesk) is where much of my current low-level systems work lives.
+[PlexyDesk](https://github.com/plexydesk) is a desktop systems project dating back to my KDE years.
 
 My work there has included areas such as input, rendering, terminal behaviour, GPU/runtime management, desktop utilities, launcher behaviour, Xwayland integration, and keeping the environment reproducible.
 
@@ -187,8 +188,8 @@ I am comfortable moving between low-level and product-level work. A typical proj
 ## 🚀 Current interests
 
 ```text
-[01] native AI-agent runtimes
-[02] developer and sysadmin agents
+[01] compiler engineering and native runtimes
+[02] local model execution and tool integration
 [03] GPU-backed applications and inference
 [04] Wayland and desktop-system engineering
 [05] terminal-first tools
