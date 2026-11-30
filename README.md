@@ -1,12 +1,14 @@
-# 👾 Siraj Razick - CTO cloudgpu.io
+# 👾 Siraj Razick - GNU/FOSS Developer CTO cloudgpu.io
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
-│ CTO :: SYSTEMS ENGINEER :: LOW-LEVEL GRAPHICS :: AI :: INFRA       │
+│ CTO :: SYSTEMS ENGINEER :: LOW-LEVEL GRAPHICS :: AI :: INFRA │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-Systems engineer and CTO of cloudgpu.io, working across low-level graphics, developer tooling, distributed systems, fintech infrastructure, and AI agents.
+Systems engineer and CTO of cloudgpu.io, working across low level graphics, developer tooling, distributed systems, fintech infrastructure, and AI agents.
+
+I specialise in web layout engines - Mozilla, Google Chrome and WebKit - my initial work started hacking KHTML
 
 I have been building software since the KDE 3/4 era, mostly in C and C++, with later work spanning Python, TypeScript, Go, Linux infrastructure, GPU workloads, and modern agent systems.
 
@@ -43,7 +45,7 @@ Earlier in my career I worked inside the codebases behind **WebKit, Google Chrom
 
 ```text
 ┌─ BROWSER SYSTEMS ────────────────────────────────────────────┐
-│ rendering · input · graphics · APIs · platform integration │
+│ rendering · input · graphics · APIs · platform integration   │
 └──────────────────────────────────────────────────────────────┘
 ```
 
@@ -151,10 +153,6 @@ The interesting part for me is not any single feature. It is the interaction bet
 
 [GoogleVoice](https://github.com/siraj/GoogleVoice) is an older C++ project from a very different era of the web. It involved building a native interface around a service that did not offer the kind of official integration surface developers would expect today.
 
-### 📷 insta360link-controller
-
-[insta360link-controller](https://github.com/siraj/insta360link-controller) is an example of the kind of software I still enjoy building: small, practical tooling that gives users direct control over hardware.
-
 ### ⚡ cloudgpu.io
 
 [cloudgpu.io](https://cloudgpu.io) is where I am exploring GPU infrastructure, AI tooling, and agent systems.
@@ -167,12 +165,12 @@ I am especially interested in reducing the amount of framework machinery between
 
 ```text
 ┌──────────── SYSTEMS ────────────┬──────────── SERVICES ────────────┐
-│ C · C++ · Linux · Wayland      │ Python · TypeScript · Go         │
-│ Qt · X11/Xwayland · GStreamer  │ PostgreSQL · GraphQL · REST      │
+│ C · C++ · Linux · Wayland       │ Python · TypeScript · Go         │
+│ Qt · X11/Xwayland · GStreamer   │ PostgreSQL · GraphQL · REST      │
 ├──────────── INFRA ──────────────┼──────────── AGENTS ──────────────┤
-│ Docker · CI/CD · packaging     │ tool calling · RAG · inference   │
-│ GPU runtimes · serverless      │ context · local/remote models    │
-└─────────────────────────────────┴───────────────────────────────────┘
+│ Docker · CI/CD · packaging      │ tool calling · RAG · inference   │
+│ GPU runtimes · serverless       │ context · local/remote models    │
+└─────────────────────────────────┴──────────────────────────────────┘
 ```
 
 I am comfortable moving between low-level and product-level work. A typical project can take me from debugging a rendering or process issue to designing an API, writing a CLI, packaging a release, or building the interface around it.
@@ -208,6 +206,6 @@ I still enjoy the same class of problem I started with: software sitting close e
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║                    CONTINUE?  [Y] / [N]                    ║
+║                    CONTINUE?  [Y] / [N]                      ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
