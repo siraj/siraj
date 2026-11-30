@@ -153,6 +153,12 @@ The interesting part for me is not any single feature. It is the interaction bet
 
 [GoogleVoice](https://github.com/siraj/GoogleVoice) is an older C++ project from a very different era of the web. It involved building a native interface around a service that did not offer the kind of official integration surface developers would expect today.
 
+### 🎮 MacQuake
+
+[MacQuake](https://github.com/plexydesk/MacQuake) is a native port of id Software's Quake to Apple Silicon macOS, written in clean C and Objective-C with no SDL or emulation layers.
+
+It keeps the original 8-bit software renderer and uses a lightweight Metal blitter for palette lookup and display, wrapped in a Cocoa launcher that handles game data setup and one-click play. The port also fixes a 64-bit QuakeC string truncation bug that crashes most naive Quake ports on modern hardware.
+
 ### ⚡ cloudgpu.io
 
 [cloudgpu.io](https://cloudgpu.io) is where I am exploring GPU infrastructure, AI tooling, and agent systems.
