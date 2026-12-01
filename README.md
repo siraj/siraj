@@ -12,6 +12,21 @@ I have worked on Mozilla, Chromium and WebKit. My early browser work began with 
 
 I have been building software since the KDE 3/4 era, mostly in C and C++, with later work spanning Python, TypeScript, Go, Linux infrastructure, GPU workloads, and modern agent systems.
 
+I build AI tools to assist humans, not to replace them — a tool should give you leverage over your own work, not take the understanding away from you. I also build tools and ways to liberate users from cloud subscriptions and the so-called "frontier model trap": the idea that you need someone else's biggest model, running in someone else's cloud, to get real work done. Most real work doesn't need that. It needs a model that fits the job, running on hardware you control, in software that keeps working when the subscription ends or the API changes underneath you. This is what I believe in, and it shapes what I choose to build.
+
+**Hola** is the agentic runtime behind this work — a small C library with the agent loop, tool registry, and model providers, so an agent can run against a hosted API or a local model on your own machine. Tools load as native plugins, sessions stay on disk, and the coding and sysadmin agents I use daily are built on the same core.
+
+**hola-cc** is a compiler for creating agents. You declare agents, skills, and tools in a small language, and it compiles them into a native executable with the runtime built in. The program says what the agent can do; the model decides which tools to call. What you ship is a binary you own, not a subscription.
+
+For an enterprise, this is not ideology — it changes the economics and the risk profile:
+
+- **Business data stays yours.** Code, documents, and customer information are processed on infrastructure you control. Nothing has to leave the building to get AI assistance, which makes compliance and confidentiality a property of the architecture, not a clause in a vendor agreement.
+- **60–90% reduction in AI spend.** Right-sized models on your own hardware replace per-token frontier API bills and per-seat subscriptions. The cost becomes hardware you already budgeted for, not a meter that runs on every prompt.
+- **Scale at your own rate.** Add capacity when the work demands it, on hardware you choose. No over-committing to cloud GPU reservations, no paying for idle capacity, no queueing behind someone else's rate limits.
+- **No vendor lock-in or forced migrations.** When a provider deprecates a model, changes pricing, or alters an API overnight, your agents keep running. You upgrade on your schedule, not theirs.
+- **Predictable latency and availability.** Inference runs next to your systems — no round trip to a distant region, no shared-tenant throttling, and it keeps working when the internet or the provider doesn't.
+- **Auditability.** You can inspect the runtime, the tools an agent may call, and where every byte of data goes. That is a much shorter security review than "trust the black box."
+
 `[ GITHUB ]` https://github.com/siraj  ·  `[ CLOUDGPU ]` https://cloudgpu.io  ·  `[ PLEXYDESK ]` https://github.com/plexydesk
 
 ---
